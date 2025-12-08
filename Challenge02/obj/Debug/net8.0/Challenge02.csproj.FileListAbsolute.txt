@@ -1,0 +1,15 @@
+/home/karolina/Projects/AdventOfCode2025/Challenge02/obj/Debug/net8.0/Challenge02.GeneratedMSBuildEditorConfig.editorconfig
+/home/karolina/Projects/AdventOfCode2025/Challenge02/obj/Debug/net8.0/Challenge02.AssemblyInfoInputs.cache
+/home/karolina/Projects/AdventOfCode2025/Challenge02/obj/Debug/net8.0/Challenge02.AssemblyInfo.cs
+/home/karolina/Projects/AdventOfCode2025/Challenge02/obj/Debug/net8.0/Challenge02.csproj.CoreCompileInputs.cache
+/home/karolina/Projects/AdventOfCode2025/Challenge02/obj/Debug/net8.0/Challenge02.sourcelink.json
+/home/karolina/Projects/AdventOfCode2025/Challenge02/bin/Debug/net8.0/Challenge02
+/home/karolina/Projects/AdventOfCode2025/Challenge02/bin/Debug/net8.0/Challenge02.deps.json
+/home/karolina/Projects/AdventOfCode2025/Challenge02/bin/Debug/net8.0/Challenge02.runtimeconfig.json
+/home/karolina/Projects/AdventOfCode2025/Challenge02/bin/Debug/net8.0/Challenge02.dll
+/home/karolina/Projects/AdventOfCode2025/Challenge02/bin/Debug/net8.0/Challenge02.pdb
+/home/karolina/Projects/AdventOfCode2025/Challenge02/obj/Debug/net8.0/Challenge02.dll
+/home/karolina/Projects/AdventOfCode2025/Challenge02/obj/Debug/net8.0/refint/Challenge02.dll
+/home/karolina/Projects/AdventOfCode2025/Challenge02/obj/Debug/net8.0/Challenge02.pdb
+/home/karolina/Projects/AdventOfCode2025/Challenge02/obj/Debug/net8.0/Challenge02.genruntimeconfig.cache
+/home/karolina/Projects/AdventOfCode2025/Challenge02/obj/Debug/net8.0/ref/Challenge02.dll
