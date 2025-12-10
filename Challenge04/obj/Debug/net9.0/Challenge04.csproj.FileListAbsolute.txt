@@ -1,0 +1,15 @@
+/home/karolina/AdventOfCode2025/Challenge04/bin/Debug/net9.0/Challenge04
+/home/karolina/AdventOfCode2025/Challenge04/bin/Debug/net9.0/Challenge04.deps.json
+/home/karolina/AdventOfCode2025/Challenge04/bin/Debug/net9.0/Challenge04.runtimeconfig.json
+/home/karolina/AdventOfCode2025/Challenge04/bin/Debug/net9.0/Challenge04.dll
+/home/karolina/AdventOfCode2025/Challenge04/bin/Debug/net9.0/Challenge04.pdb
+/home/karolina/AdventOfCode2025/Challenge04/obj/Debug/net9.0/Challenge04.GeneratedMSBuildEditorConfig.editorconfig
+/home/karolina/AdventOfCode2025/Challenge04/obj/Debug/net9.0/Challenge04.AssemblyInfoInputs.cache
+/home/karolina/AdventOfCode2025/Challenge04/obj/Debug/net9.0/Challenge04.AssemblyInfo.cs
+/home/karolina/AdventOfCode2025/Challenge04/obj/Debug/net9.0/Challenge04.csproj.CoreCompileInputs.cache
+/home/karolina/AdventOfCode2025/Challenge04/obj/Debug/net9.0/Challenge04.sourcelink.json
+/home/karolina/AdventOfCode2025/Challenge04/obj/Debug/net9.0/Challenge04.dll
+/home/karolina/AdventOfCode2025/Challenge04/obj/Debug/net9.0/refint/Challenge04.dll
+/home/karolina/AdventOfCode2025/Challenge04/obj/Debug/net9.0/Challenge04.pdb
+/home/karolina/AdventOfCode2025/Challenge04/obj/Debug/net9.0/Challenge04.genruntimeconfig.cache
+/home/karolina/AdventOfCode2025/Challenge04/obj/Debug/net9.0/ref/Challenge04.dll
